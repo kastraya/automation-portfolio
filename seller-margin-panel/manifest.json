@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Seller Margin Panel (demo)",
+  "version": "0.1.0",
+  "description": "Side panel that reads a product page and shows fees, profit, margin and ROI. Portfolio demo with placeholder fee rules.",
+  "permissions": ["sidePanel", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Open Seller Margin Panel" },
+  "side_panel": { "default_path": "panel.html" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.com/*",
+        "https://www.amazon.co.uk/*",
+        "https://www.amazon.de/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

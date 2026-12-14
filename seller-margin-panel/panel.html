@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seller Margin Panel</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+  <header>
+    <h1>Seller Margin Panel</h1>
+    <span id="mode" class="badge">demo</span>
+  </header>
+
+  <section id="product" class="card">
+    <div class="muted small" id="status">Reading the page…</div>
+    <div id="title" class="title"></div>
+    <div class="meta"><span id="asin"></span><span id="category"></span></div>
+    <button id="refresh" class="link">Read page again</button>
+  </section>
+
+  <form id="form" class="card">
+    <div class="grid">
+      <label>Sale price <input id="salePrice" type="number" step="0.01" min="0" /></label>
+      <label>Your buy cost <input id="buyCost" type="number" step="0.01" min="0" /></label>
+      <label>Shipping to warehouse <input id="shippingToWarehouse" type="number" step="0.01" min="0" value="0.80" /></label>
+      <label>Other costs (ads, prep) <input id="otherCosts" type="number" step="0.01" min="0" value="0.50" /></label>
+      <label>Category <select id="categorySelect"></select></label>
+      <label>Size tier <select id="sizeTier"></select></label>
+      <label>Target ROI % <input id="targetRoi" type="number" step="1" min="0" value="30" /></label>
+    </div>
+  </form>
+
+  <section class="card results">
+    <div class="big"><span>Profit per unit</span><strong id="profit">–</strong></div>
+    <div class="row"><span>Margin</span><strong id="margin">–</strong></div>
+    <div class="row"><span>ROI</span><strong id="roi">–</strong></div>
+    <hr />
+    <div class="row"><span>Referral fee</span><span id="referralFee">–</span></div>
+    <div class="row"><span>Fulfilment fee</span><span id="fulfilmentFee">–</span></div>
+    <div class="row"><span>Total cost per unit</span><span id="unitCost">–</span></div>
+    <div class="row"><span>Break-even sale price</span><span id="breakEven">–</span></div>
+    <div class="row"><span>Max buy cost for target ROI</span><span id="maxBuyCost">–</span></div>
+    <p class="muted small">Fee rules are placeholders for this demo. A client version would use Amazon's Product Fees API.</p>
+  </section>
+
+  <section class="card">
+    <div class="actions">
+      <button id="save">Save to history</button>
+      <button id="export" class="secondary">Export CSV</button>
+    </div>
+    <ul id="history"></ul>
+  </section>
+
+  <script src="calc.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

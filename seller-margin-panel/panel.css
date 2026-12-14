@@ -1,0 +1,25 @@
+:root { --green: #0a7d4f; --red: #b3261e; --ink: #1d2433; --muted: #667085; --line: #e4e7ec; }
+* { box-sizing: border-box; }
+body { overflow-x: hidden; margin: 0; padding: 12px; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #f6f7f9; }
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+h1 { font-size: 16px; margin: 0; }
+.badge { font-size: 11px; background: #eef4ff; color: #3538cd; padding: 2px 8px; border-radius: 10px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-bottom: 10px; }
+.title { font-weight: 600; margin: 4px 0; }
+.meta { display: flex; gap: 10px; color: var(--muted); font-size: 12px; }
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+label { min-width: 0; display: flex; flex-direction: column; font-size: 12px; color: var(--muted); gap: 3px; }
+input, select { width: 100%; min-width: 0; font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); background: #fff; }
+.results .row, .results .big { display: flex; justify-content: space-between; padding: 3px 0; }
+.results .big strong { font-size: 22px; }
+.pos { color: var(--green); }
+.neg { color: var(--red); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 8px 0; }
+.actions { display: flex; gap: 8px; }
+button { font: inherit; padding: 7px 12px; border-radius: 6px; border: 0; background: var(--green); color: #fff; cursor: pointer; }
+button.secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+button.link { background: none; color: #3538cd; padding: 0; margin-top: 6px; font-size: 12px; }
+#history { list-style: none; padding: 0; margin: 10px 0 0; font-size: 12px; }
+#history li { display: flex; justify-content: space-between; padding: 4px 0; border-top: 1px solid var(--line); }
